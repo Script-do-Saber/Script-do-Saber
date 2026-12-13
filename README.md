@@ -89,14 +89,20 @@ Our volunteer programming school aims to teach:
 ---
 
 
-## 📊 GITHUB STATISTICS
+## 📊 ESTATÍSTICAS DO SCRIPT DO SABER
 
 <p align="center">
-  <img height="160"
-       src="https://github-readme-stats.vercel.app/api?username=Script-do-Saber&show_icons=true&theme=tokyonight&hide_border=true" />
+  <img
+    height="160"
+    src="https://github-readme-stats.vercel.app/api?username=Script-do-Saber&show_icons=true&theme=tokyonight&hide_border=true"
+    alt="Estatísticas do GitHub"
+  />
 
-  <img height="190"
-       src="./assets/top-languages.svg" />
+  <img
+    height="205"
+    src="./assets/top-languages.svg"
+    alt="Linguagens de programação dos repositórios públicos"
+  />
 </p>
 
 ---
