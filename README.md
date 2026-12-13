@@ -1,5 +1,5 @@
 
-# 🚀 Script do Saber
+# Script do Saber
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:155E75,100:00B4D8&height=180&section=header&text=SCRIPT%20DO%20SABER&fontSize=38&fontColor=ffffff" width="100%" />
@@ -15,7 +15,7 @@
 
 ---
 
-## 👋 Hello! We Are Script do Saber
+## Hello! We Are Script do Saber
 
 We are a technology initiative focused on software development, applications, websites, and automation solutions.
 
@@ -25,7 +25,7 @@ We believe that anyone with a smartphone, internet access, and the willingness t
 
 ---
 
-## 🛠️ TECHNOLOGIES
+## TECHNOLOGIES
 
 ### Programming Languages
 
