@@ -106,12 +106,6 @@ We believe that teaching someone to code means giving them the tools to build th
 
 **A smartphone, internet access, and the willingness to learn. That's how a new programmer begins.**
 
-Developing solutions.
-
-Automating processes.
-
-Sharing knowledge.
-
-Transforming opportunities into reality.
+Developing solutions | Automating processes | Sharing knowledge | Transforming opportunities into reality.
 
 </div>
