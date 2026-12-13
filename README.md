@@ -6,40 +6,40 @@
 </p>
 
 <p align="center">
-  <strong>Desenvolvimento Web • Tecnologia • Educação</strong>
+  <strong>Web Development • Technology • Education</strong>
 </p>
 
 <p align="center">
-  Conhecimento que conecta. Tecnologia que transforma.
+  Knowledge Connects. Technology Transforms.
 </p>
 
 ---
 
-## 👋 Olá! Somos o Script do Saber
+## 👋 Hello! We Are Script do Saber
 
-Somos uma iniciativa de tecnologia dedicada ao desenvolvimento de sistemas, aplicações, sites e soluções de automação.
+We are a technology initiative focused on software development, applications, websites, and automation solutions.
 
-Também trabalhamos para democratizar o ensino de programação, oferecendo oportunidades de aprendizado para quem deseja entrar no mundo da tecnologia.
+We also work to make programming education accessible to everyone, creating learning opportunities for people who want to enter the world of technology.
 
-Acreditamos que qualquer pessoa com um celular, internet e vontade de aprender pode começar a programar.
+We believe that anyone with a smartphone, internet access, and the willingness to learn can start coding.
 
 ---
 
-## 🛠️ TECNOLOGIAS
+## 🛠️ TECHNOLOGIES
 
-### Linguagens
+### Programming Languages
 
 <p>
   <img src="https://skillicons.dev/icons?i=python,js,java,cs,lua" />
 </p>
 
-### Desenvolvimento Web
+### Web Development
 
 <p>
   <img src="https://skillicons.dev/icons?i=html,css,js,react,nodejs" />
 </p>
 
-### Ferramentas
+### Tools
 
 <p>
   <img src="https://skillicons.dev/icons?i=git,github,vscode,linux,bash" />
@@ -47,48 +47,48 @@ Acreditamos que qualquer pessoa com um celular, internet e vontade de aprender p
 
 ---
 
-## 💻 PROJETOS EM DESTAQUE
+## 💻 FEATURED PROJECTS
 
 ### 🎮 MilesFutureCity
 
-Projeto de jogo no Roblox com sistemas de movimentação, combate, missões e mecânicas de teias.
+A Roblox game project featuring movement systems, combat, missions, and web-swinging mechanics.
 
 `Lua` `Roblox Studio`
 
-### 🎨 Criador de Sprites
+### 🎨 Sprite Creator
 
-Ferramenta para criação de desenhos em pixel art com grade interativa.
-
-`HTML` `CSS` `JavaScript`
-
-### 🎓 Portal Escolar
-
-Plataforma educacional com foco no ensino gratuito de programação e tecnologia.
+A pixel art creation tool with an interactive grid for designing sprites.
 
 `HTML` `CSS` `JavaScript`
 
-### ⚙️ Sistemas de Automação
+### 🎓 Educational Portal
 
-Desenvolvimento de ferramentas para automatizar tarefas e organizar processos.
+An educational platform focused on free programming and technology education.
+
+`HTML` `CSS` `JavaScript`
+
+### ⚙️ Automation Systems
+
+Development of tools to automate tasks, organize information, and improve workflows.
 
 `Python` `JavaScript`
 
 ---
 
-## 🎓 EDUCAÇÃO TECNOLÓGICA
+## 🎓 TECHNOLOGY EDUCATION
 
-Nossa escola voluntária tem como objetivo ensinar:
+Our volunteer programming school aims to teach:
 
-- Lógica de programação.
-- Desenvolvimento de sites.
-- HTML, CSS e JavaScript.
-- Python para iniciantes.
-- Criação de projetos.
-- Programação usando celular.
+- Programming logic.
+- Website development.
+- HTML, CSS, and JavaScript.
+- Python for beginners.
+- Practical project development.
+- Programming using smartphones.
 
 ---
 
-## 📊 ESTATÍSTICAS
+## 📊 GITHUB STATISTICS
 
 <p align="center">
   <img height="160" src="https://github-readme-stats.vercel.app/api?username=Script-do-Saber&show_icons=true&theme=tokyonight&hide_border=true" />
@@ -97,7 +97,15 @@ Nossa escola voluntária tem como objetivo ensinar:
 
 ---
 
-## 🤝 CONECTE-SE CONOSCO
+## 🌐 OUR MISSION
+
+To develop technology, share knowledge, and create opportunities for more people to participate in the digital world.
+
+## 🤝 JOIN US
+
+Want to learn programming, collaborate on projects, or share knowledge?
+
+We are building a community where everyone can learn, teach, and create.
 
 <p align="center">
   <a href="https://github.com/Script-do-Saber">
@@ -106,7 +114,7 @@ Nossa escola voluntária tem como objetivo ensinar:
 </p>
 
 <p align="center">
-  **Conhecimento que conecta. Tecnologia que transforma.**
+  <strong>Knowledge Connects. Technology Transforms.</strong>
 </p>
 
 <p align="center">
