@@ -1,8 +1,10 @@
 
-<svg xmlns="http://www.w3.org/2000/svg"
-     width="495" height="190">
-  <rect width="100%" height="100%" rx="10" fill="#1a1b27"/>
-  <text x="25" y="95" fill="#c0caf5" font-size="16">
-    Aguardando primeira atualização...
+<svg xmlns="http://www.w3.org/2000/svg" width="495" height="205" viewBox="0 0 495 205">
+  <rect width="100%" height="100%" rx="12" fill="#1a1b27"/>
+  <text x="25" y="40" fill="#70a5fd" font-size="18" font-family="Arial" font-weight="bold">
+    Linguagens do Script do Saber
+  </text>
+  <text x="25" y="85" fill="#a9b1d6" font-size="13" font-family="Arial">
+    Aguardando a primeira atualização automática...
   </text>
 </svg>
